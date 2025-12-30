@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: Inter, Arial, sans-serif;
+}
+
+
+#money {
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.money {
+    background: linear-gradient(
+        135deg,
+        rgba(25,25,25,0.65),
+        rgba(45,45,45,0.35)
+    );
+    backdrop-filter: blur(14px);
+    padding: 8px 14px;
+    border-radius: 12px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 130px;
+    font-size: 14px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 6px 18px rgba(0,0,0,0.35);
+}
+
+.cash i { color: #2ecc71; }
+.bank i { color: #3498db; }
+
+
+#stats {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.stat {
+    width: 56px;
+    height: 56px;
+    background: rgba(20,20,20,0.45);
+    backdrop-filter: blur(14px);
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 6px 18px rgba(0,0,0,0.35);
+}
+
+.stat i {
+    color: white;
+    font-size: 16px;
+    z-index: 2;
+}
+
+.stat svg {
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    transform: rotate(-90deg);
+}
+
+.stat circle {
+    fill: none;
+    stroke-width: 4;
+    cx: 28;
+    cy: 28;
+    r: 24;
+}
+
+.stat circle:first-child {
+    stroke: rgba(255,255,255,0.15);
+}
+
+.stat .progress {
+    stroke-dasharray: 150;
+    stroke-dashoffset: 150;
+    transition: stroke-dashoffset 0.3s ease;
+}
+
+.health .progress { stroke: #e74c3c; }
+.armor .progress { stroke: #3498db; }
+.hunger .progress { stroke: #f1c40f; }
+.thirst .progress { stroke: #1abc9c; }
+.stamina .progress { stroke: #9b59b6; }
+
+
+#vehicle {
+    position: absolute;
+    bottom: 32px;
+    right: 32px;
+    background: rgba(20,20,20,0.45);
+    backdrop-filter: blur(14px);
+    border-radius: 14px;
+    padding: 12px;
+    color: white;
+    font-size: 14px;
+    display: none;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 6px 18px rgba(0,0,0,0.35);
+}
+
+#vehicle div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+#job {
+    background: linear-gradient(
+        135deg,
+        rgba(25,25,25,0.6),
+        rgba(97, 4, 134, 0.3)
+    );
+    backdrop-filter: blur(14px);
+    padding: 8px 14px;
+    border-radius: 12px;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.08),
+        0 6px 18px rgba(0,0,0,0.35);
+}
+
+#job i {
+    color: #ffffff;
+}
+#watermark {
+    position: absolute;
+    top: 12px;
+    left: 28px;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#watermark img {
+    display: block;
+    max-height: 75px; 
+    width: auto;     
+}
